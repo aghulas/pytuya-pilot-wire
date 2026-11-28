@@ -9,6 +9,9 @@ First version published on PyPI. No change to the code.
 
 - Packaging for PyPI: a publication workflow (`.github/workflows/publish.yml`, Trusted
   Publishing, on a published GitHub release), `python -m build` and `twine check` in CI.
+- Published on PyPI by the owner: https://pypi.org/project/pytuya-pilot-wire/0.5.2/. The
+  release workflow did not upload it (no trusted publisher matched); it uploads a later release
+  once a trusted publisher is registered on the project's PyPI page.
 
 ## 0.5.1 — 2026-11-28
 
