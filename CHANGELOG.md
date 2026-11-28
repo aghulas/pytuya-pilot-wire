@@ -3,6 +3,13 @@
 Versions follow the bridge that uses them (`tuyapilot2mqtt`); every one is a tag of this
 repository. Unreleased changes are at the top.
 
+## Unreleased
+
+- Removed the GitHub Actions publication workflow (`publish.yml`). It could not upload without a
+  trusted publisher registered on PyPI, so each release job failed. Releases are published by
+  the owner with `python -m build`, `twine check` and an upload from a tagged checkout; CI still
+  builds and checks the distributions.
+
 ## 0.5.2 — 2026-11-28
 
 First version published on PyPI. No change to the code.
