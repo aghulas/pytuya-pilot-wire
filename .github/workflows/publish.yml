@@ -1,8 +1,9 @@
 name: Publish to PyPI
 
 # Runs only when a GitHub release is published, and only for a tag whose version is the one in
-# pyproject.toml. PyPI accepts the upload only once a Trusted Publisher is registered there for
-# this repository, this workflow and the `pypi` environment (an owner's step on pypi.org).
+# pyproject.toml. PyPI accepts the upload only once a trusted publisher is registered on the
+# project (pypi.org → pytuya-pilot-wire → Manage → Publishing: owner aghulas, repository
+# pytuya-pilot-wire, workflow publish.yml, environment pypi) — an owner's step.
 on:
   release:
     types: [published]
