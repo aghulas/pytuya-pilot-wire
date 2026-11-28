@@ -13,12 +13,14 @@ Unofficial: not affiliated with Tuya.
 
 ## Status
 
-Pre-alpha. Made for PyPI (`pip install "pytuya-pilot-wire[all]"`), not published there yet;
-until then, install a tagged version from git, with the extras of the channels used:
+Pre-alpha. On PyPI from 0.5.2; install it with the extras of the channels used:
 
 ```bash
-pip install "pytuya-pilot-wire[all] @ git+https://github.com/aghulas/pytuya-pilot-wire@v0.3.0"
+pip install "pytuya-pilot-wire[all]"
 ```
+
+Every version is also a tag of this repository
+(`pip install "pytuya-pilot-wire[all] @ git+https://github.com/aghulas/pytuya-pilot-wire@v0.5.2"`).
 
 Changes: [`CHANGELOG.md`](https://github.com/aghulas/pytuya-pilot-wire/blob/main/CHANGELOG.md).
 

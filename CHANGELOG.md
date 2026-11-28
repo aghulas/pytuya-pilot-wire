@@ -3,7 +3,9 @@
 Versions follow the bridge that uses them (`tuyapilot2mqtt`); every one is a tag of this
 repository. Unreleased changes are at the top.
 
-## Unreleased
+## 0.5.2 — 2026-11-28
+
+First version published on PyPI. No change to the code.
 
 - Packaging for PyPI: a publication workflow (`.github/workflows/publish.yml`, Trusted
   Publishing, on a published GitHub release), `python -m build` and `twine check` in CI.
